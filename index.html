@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fluxvideo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1d26, #123);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px 15px;
+      background: linear-gradient(90deg, #c62828, #2e7d32);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .snow {
+      position: fixed;
+      top: -10px;
+      color: white;
+      animation: fall linear infinite;
+      font-size: 18px;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+      }
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    textarea {
+      width: 90%;
+      height: 100px;
+      border-radius: 8px;
+      border: none;
+      padding: 10px;
+      margin-top: 15px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #ff5252;
+      color: white;
+      font-size: 16px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎄 Fluxvideo ✨</h1>
+  <p>Edição e criação de vídeos com IA</p>
+</header>
+
+<main>
+  <h2>Crie seu vídeo</h2>
+  <p>Descreva o vídeo que você quer criar:</p>
+
+  <textarea placeholder="Ex: Um vídeo motivacional de ano novo..."></textarea>
+  <br>
+  <button>Criar vídeo (IA)</button>
+
+  <p style="margin-top:20px;">🎁 Promoção de Natal & Ano Novo</p>
+  <p>5 usos grátis • PRO: 200 Kz</p>
+</main>
+
+<footer>
+  <p>Fluxvideo © 2025</p>
+</footer>
+
+<script>
+  function criarNeve() {
+    const snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    document.body.appendChild(snow);
+
+    setTimeout(() => {
+      snow.remove();
+    }, 5000);
+  }
+
+  setInterval(criarNeve, 300);
+</script>
+
+</body>
+  </html>
